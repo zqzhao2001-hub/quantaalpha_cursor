@@ -1,0 +1,121 @@
+
+!.env.example
+!quantaalpha/log/
+# ---- Binary / large files ----
+# ---- Cache ----
+# ---- Data & Results (local experiment outputs) ----
+# ---- Environments ----
+# ---- Factor library outputs (generated at runtime) ----
+# ---- IDE / Editor ----
+# ---- Legacy / deprecated directories ----
+# ---- Logs ----
+# ---- Misc ----
+# ---- Node.js (frontend) ----
+# ---- Python ----
+# ---- Sphinx documentation ----
+# ---- Testing & Coverage ----
+# ---- Translations ----
+# ---- Type checking ----
+# =============================================================================
+# Local notes file (optional filename)
+# QuantaAlpha .gitignore
+# synced ignore
+*$py.class
+*.cover
+*.db
+*.egg
+*.egg-info/
+*.h5
+*.ipynb
+*.log
+*.manifest
+*.mo
+*.out
+*.pem
+*.pkl
+*.pot
+*.pth
+*.py,cover
+*.py[cod]
+*.so
+*.spec
+*.swo
+*.swp
+*_analysis*.csv
+*_analysis*.json
+*_debug*
+*cache*/
+*cache.json
+*qlib_res.csv
+*~
+*私钥*
+.DS_Store
+.cache
+.coverage
+.coverage.*
+.dmypy.json
+.eggs/
+.env
+.env.*
+.hypothesis/
+.idea/
+.installed.cfg
+.ipynb_checkpoints/
+.mypy_cache/
+.next/
+.nox/
+.pyre/
+.pytest_cache/
+.tox/
+.turbo/
+.venv
+.vscode/
+/backend/
+/log/
+ENV/
+LOCAL_SECRETS*
+MANIFEST
+Pipfile
+__pycache__/
+all_factors_library*.json
+alphaagent.egg-info/
+alphaagent/
+alphaagent_backup/
+backtest_v2_backup/
+backtest_v2_results*/
+backtest_v2_results/
+build/
+coverage.xml
+data/
+develop-eggs/
+dist/
+dmypy.json
+docs/_build/
+env.bak/
+env_tpl/
+factor_library/
+factor_library_manager_backup.py
+factor_template/mlruns/
+factor_zoo/
+git_ignore_folder/
+home/
+htmlcov/
+mlruns/
+node_modules/
+nosetests.xml
+npm-debug.log*
+pip-delete-this-directory.txt
+pip-log.txt
+pip-wheel-metadata/
+public/
+quantaalpha.egg-info/
+release-notes.md
+reports/
+saved_mlruns/
+sdist/
+share/python-wheels/
+venv.bak/
+venv/
+wheels/
+yarn-debug.log*
+yarn-error.log*
